@@ -3,6 +3,7 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 */
+Fancybox.bind('[data-fancybox]'); 
 
 (function() {
 
@@ -37,9 +38,9 @@
 					// Images (in the format of 'url': 'alignment').
 						images: {
 							// Change old images to trucks
-							'images/truck1.png': 'center',
-							'images/truck2.png': 'center',
-							'images/truck3.png': 'center'
+							'images/truck1.webp': 'center',
+							'images/truck2.webp': 'center',
+							'images/truck3.webp': 'center'
 						},
 
 					// Delay.
